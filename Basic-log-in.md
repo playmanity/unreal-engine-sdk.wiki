@@ -5,7 +5,7 @@ This will guide through having a basic authentication with playmanity on your pr
 
 ### Prerequisites
 
-You need the Unreal Engine 4.27.2 version. Support for Unreal Engine 5 may come soon.
+You need the Unreal Engine 4.27 version. Support for Unreal Engine 5 may come soon.
   ```sh
   https://www.unrealengine.com/fr/download
   ```
