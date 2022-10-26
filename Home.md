@@ -5,4 +5,4 @@ Welcome to the Playmanity-Unreal-Engine-SDK documentation!
 
 ### Quick start
 
-## Create a login system with playmanity. [Click here.](https://github.com/playmanity/Playmanity-Unreal-Engine-SDK/wiki/Basic-log-in)
+## Create a login system with playmanity; [Click here.](https://github.com/playmanity/Playmanity-Unreal-Engine-SDK/wiki/Basic-log-in)
