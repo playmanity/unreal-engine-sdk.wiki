@@ -60,7 +60,7 @@ Code:
 Just check the boolean "Show Ad After Login" to your existing login blueprint.
 It is on the Create Login to Playmanity Widget.
 
-# ### ![image](https://user-images.githubusercontent.com/53857450/198838861-5cfa4185-6652-462a-8278-facae6d94da6.png)
+![image](https://user-images.githubusercontent.com/53857450/198838861-5cfa4185-6652-462a-8278-facae6d94da6.png)
 
 
 
